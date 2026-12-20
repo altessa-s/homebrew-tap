@@ -2,17 +2,17 @@
 class Snctl < Formula
   desc "Command-line client for the Supernote cloud"
   homepage "https://github.com/altessa-s/snctl"
-  version "1.0.3"
+  version "1.0.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/altessa-s/snctl/releases/download/v1.0.3/snctl_1.0.3_darwin_arm64.zip"
-      sha256 "90556a3a6f0d3b5c97adc1d50cb73bc0306cd981abd5bd78c159352eb856c046"
+      url "https://github.com/altessa-s/snctl/releases/download/v1.0.4/snctl_1.0.4_darwin_arm64.zip"
+      sha256 "73394686d81496f596dcea378000fa27e9504441c4165920118882a9e411712c"
     end
     on_intel do
-      url "https://github.com/altessa-s/snctl/releases/download/v1.0.3/snctl_1.0.3_darwin_amd64.zip"
-      sha256 "27a8cbe3d37d7af6aacffe7e468fbea29c4aa175eae2a3f267fc35d6437e93a0"
+      url "https://github.com/altessa-s/snctl/releases/download/v1.0.4/snctl_1.0.4_darwin_amd64.zip"
+      sha256 "de1e3d7af777566ce8785587c031fcdafbad3b08728497fdeffd08f7275900f9"
     end
   end
 
@@ -22,12 +22,12 @@ class Snctl < Formula
     depends_on "freetype"
 
     on_arm do
-      url "https://github.com/altessa-s/snctl/releases/download/v1.0.3/snctl_1.0.3_linux_arm64.tar.gz"
-      sha256 "56fe53f299e3a7be7f1420f456a9153db8e740f81f65d207c5528b16cfbddc76"
+      url "https://github.com/altessa-s/snctl/releases/download/v1.0.4/snctl_1.0.4_linux_arm64.tar.gz"
+      sha256 "ac4ec092dc10e7f2ef81efb4b399a45ab2cff830a6a6aef9469473e0a4273f64"
     end
     on_intel do
-      url "https://github.com/altessa-s/snctl/releases/download/v1.0.3/snctl_1.0.3_linux_amd64.tar.gz"
-      sha256 "b829e09f5ce29b135fd55ff1b93224e04646f1256383c0745988f41a8fd91d32"
+      url "https://github.com/altessa-s/snctl/releases/download/v1.0.4/snctl_1.0.4_linux_amd64.tar.gz"
+      sha256 "8174c30ebe09622dcc49698ca3993bde306fd2763a8a91f6ca8e8a4f283f132f"
     end
   end
 
