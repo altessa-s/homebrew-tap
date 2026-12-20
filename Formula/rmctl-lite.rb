@@ -2,28 +2,28 @@
 class RmctlLite < Formula
   desc "Command-line client for the reMarkable cloud, without rendering"
   homepage "https://github.com/altessa-s/rmctl"
-  version "1.5.0"
+  version "1.5.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.0/rmctl-lite_1.5.0_darwin_arm64.zip"
-      sha256 "ef3a275ace342ecafaf3b8a3da304d90e886742491b58860a61a0f3ca8920aee"
+      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.2/rmctl-lite_1.5.2_darwin_arm64.zip"
+      sha256 "86a90af3e972511b86f2f38fc8ccbbdfeda45c49b82a79cd82504c9c867a2bb8"
     end
     on_intel do
-      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.0/rmctl-lite_1.5.0_darwin_amd64.zip"
-      sha256 "169fae1b5209f98b719cc1496423b8170d93fc2521a2ccadb4d720f206e6e85e"
+      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.2/rmctl-lite_1.5.2_darwin_amd64.zip"
+      sha256 "b3a5c8f35f39a1cbc01ce10514c6d4a3ecdd1c51cb863dded1401e3af74903f5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.0/rmctl-lite_1.5.0_linux_arm64.tar.gz"
-      sha256 "127a40a19e3e88640fdcd25216661e716b40e77a39fd7f34a4f9c612dbe1008f"
+      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.2/rmctl-lite_1.5.2_linux_arm64.tar.gz"
+      sha256 "79906024d595965a6c97d19cc903b8bede03968ecf2e14592f7272621d66adb9"
     end
     on_intel do
-      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.0/rmctl-lite_1.5.0_linux_amd64.tar.gz"
-      sha256 "4b91443bb8a1285332f6e1e871eb0c03b3116e84ce00237240126367146b9357"
+      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.2/rmctl-lite_1.5.2_linux_amd64.tar.gz"
+      sha256 "d445981d280d927aba47578321d5bc478f2e817018cd9e280871dd92335b05dd"
     end
   end
 
