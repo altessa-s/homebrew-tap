@@ -2,17 +2,17 @@
 class Rmctl < Formula
   desc "Command-line client for the reMarkable cloud"
   homepage "https://github.com/altessa-s/rmctl"
-  version "1.5.2"
+  version "1.5.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.2/rmctl_1.5.2_darwin_arm64.zip"
-      sha256 "5b6a8ad7d13f7ee3ac5869168a01e3a2d77a8766428f8b656249e68dd7b58008"
+      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.3/rmctl_1.5.3_darwin_arm64.zip"
+      sha256 "798d0892575f0683b622d7aaa8b9eb92b1f6131b9439ff633e27569ccd9c2e1e"
     end
     on_intel do
-      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.2/rmctl_1.5.2_darwin_amd64.zip"
-      sha256 "532b63489a917c5bbba7b3efcd4c8db928a40f0f9611867d19ae9580d1acde15"
+      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.3/rmctl_1.5.3_darwin_amd64.zip"
+      sha256 "768a90b936b0acdac44c42c1e49737825a873c511d9a2151e76f13de94e5bad9"
     end
   end
 
@@ -24,12 +24,12 @@ class Rmctl < Formula
     depends_on "pango"
 
     on_arm do
-      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.2/rmctl_1.5.2_linux_arm64.tar.gz"
-      sha256 "1c9a5d4118ce8419d1425e0dedd0de3c4bf8303441b9f2a78438ca4254156838"
+      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.3/rmctl_1.5.3_linux_arm64.tar.gz"
+      sha256 "731663d5dc66d74aba1aed1e8d81c32221a9890726402812ef938ceb5d36fcac"
     end
     on_intel do
-      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.2/rmctl_1.5.2_linux_amd64.tar.gz"
-      sha256 "fb5d185aee0a866f8c231bf52805e2927c03ea73c97f39b694140a89e3155013"
+      url "https://github.com/altessa-s/rmctl/releases/download/v1.5.3/rmctl_1.5.3_linux_amd64.tar.gz"
+      sha256 "efe3432edcdaf70181d890a67ea299cfb0b69b7e8264709d40d9e2c04cc6496b"
     end
   end
 
